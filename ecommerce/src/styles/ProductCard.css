@@ -1,0 +1,64 @@
+.card {
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.card-body {
+  padding: 12px;
+}
+
+.card-body h3 {
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  overflow: hidden;
+}
+
+/* Price Section */
+.price-section {
+  margin-top: 6px;
+}
+
+.new-price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.old-price {
+  font-size: 14px;
+  text-decoration: line-through;
+  color: gray;
+  margin-left: 8px;
+}
+
+.discount {
+  font-size: 13px;
+  color: green;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.card-body button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 7px;
+  border: none;
+  background: black;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}

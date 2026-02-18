@@ -1,0 +1,116 @@
+/* Main Container */
+.bill-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+.bill-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Cart Items Section */
+.bill-items {
+  margin-bottom: 30px;
+}
+
+.bill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.bill-item:last-child {
+  border-bottom: none;
+}
+
+.bill-item-name {
+  font-weight: 600;
+  color: #444;
+}
+
+.bill-item-price {
+  font-weight: bold;
+  color: #222;
+}
+
+/* Total Section */
+.bill-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px solid #ddd;
+}
+
+/* Billing Form */
+.billing-form {
+  margin-top: 40px;
+}
+
+.billing-form h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.billing-form input,
+.billing-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.billing-form input:focus,
+.billing-form textarea:focus {
+  border-color: #ff6b6b;
+  outline: none;
+}
+
+/* Proceed Button */
+.proceed-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff6b6b;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.proceed-btn:hover {
+  background-color: #e63946;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .bill-container {
+    padding: 20px;
+  }
+
+  .bill-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bill-total {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
